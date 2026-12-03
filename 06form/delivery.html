@@ -50,28 +50,25 @@
 
                 <legend>Customer Information</legend>
 
-                <label>First Name*<input type="text" name="fname" required></label>
-                <label>Last Name*<input type="text" name="lname" required></label>
-                <label>Cell Number*<input type="tel" name="Phone" required placeholder="000-000-0000"></label>
+                <label>First Name* <input type="text" name="fname" required></label>
+                <label>Last Name* <input type="text" name="lname" required></label>
+                <label>Phone*_____ <input type="tel" name="Phone" required placeholder="000-000-0000"></label>
+                <label>Email*______<input type="email" name="email" required></label>
 
             </fieldset>
 
             <fieldset>
 
-                <legend>Delivery MethodInformation</legend>
-                <label><input type="radio" name="method" value="drone" required> Drone Delivery (2hrs)</label>
-                <label><input type="radio" name="method" value="courier" required> Courier Delivery (4hrs)</label>
-                <label><input type="radio" name="method" value="express" required> Express Delivery (1hr)</label>
+                <legend>How You Want it Delivered</legend>
+                <label><input type="radio" name="method" value="same day" required>$25 Same Day</label>
+                <label><input type="radio" name="method" value="drone" required>Free Next Day</label>
             </fieldset>
 
             <fieldset>
 
-                <legend>Delivery Options</legend>
-                <label><input type="checkbox" name="porch" value="chosen"> Front Porch</label>
-                <label><input type="checkbox" name="backporch" value="chosen"> Back Porch</label>
-                <label><input type="checkbox" name="garage" value="chosen"> Garage</label>
-                <label><input type="checkbox" name="frontporch" value="chosen"> Front Porch</label>
-
+                <legend>Where Do You Want It Delivered?</legend>
+                <label><input type="checkbox" name="porch" value="chosen"> Front Door</label>
+                <label><input type="checkbox" name="porch" value="chosen"> Mail Box</label>    
                 
                 <label>
                 <select name="time">
