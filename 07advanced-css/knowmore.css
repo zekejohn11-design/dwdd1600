@@ -26,51 +26,179 @@ header span {
     text-align: center;
 }
 
-/*Navigation stuff here*/
-nav {
-    background-color: #606060;
-    padding: 10px;
-    text-align: center;
+.myForm fieldset {
+    border: 1px solid #da9a19;
+    margin-bottom: 2rem;
+    border-width: 2px;
+    border-radius: 30px;
+    padding: 1rem;
+    width: auto;
 }
 
-
-
-nav ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    text-align: center;
-}
-
-nav ul li {
-    display: inline-block;
-    margin: 0 10px;
-    text-align: center;
-}
-
-nav ul li a {
-    text-decoration: none;
-    color: white;
+.myForm legend {
     font-weight: bold;
-    text-align: center;
+    color: #da9a19;
 }
 
-nav li.active a {
-    background-color: #da9a19;
-    text-align: center;
+.myForm label {
+    margin-bottom: 0.5rem;
+    padding: .2rem;
+    display: block;
 }
 
-nav a:hover {
-    background-color: #da9a19;
-    text-align: center;
+
+
+.myForm label,
+.myForm select,
+.myForm [type=text],
+.myForm [type=email],
+.myForm [type=tel] {
+    display: center;
 }
+
+.myForm [type=text],
+.myForm [type=tel],
+.myForm select,
+.myForm [type=email],
+.myForm textarea {
+    border: 1px solid #da9a19;
+    padding: .3rem;
+    width: 250px;
+    border-radius: .3rem;
+    font-family: "PT Serif", serif;
+    margin: 0;
+}
+
+.myForm textarea {
+    height: 6rem;
+}
+
+.myForm :required {
+    background-color: rgba(218, 154, 25, 0.1);
+}
+
+
+.myForm [type=submit] {
+    background-color: #da9a19;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "PT Serif", serif;
+    margin: 0;
+    font-weight: bold;
+}
+
+
+
+main h1,
+main h2,
+main h3,
+main p,
+footer,
+address,
+address p,
+figcaption {
+    text-align: center;
+
+}
+
+
+/*Navigation stuff here*/
+
+
+/** Small Screen Navigation **/
+
+@media only screen and (max-width: 600px) {
+    nav ul {
+        padding: 0;
+        margin: 0;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        padding: .8rem;
+        color: white;
+        background-color: #606060;
+        font-family: "PT Serif", serif;
+        margin: 0;
+        font-weight: bold;
+        text-decoration: none;
+        text-transform: uppercase;
+    }
+
+    nav .active a {
+        background-color: #da9a19;
+        color: white;
+        background-image: linear-gradient(to top, #da9a19, #e6cfa1);
+    }
+}
+
+
+/** end small screen navigation **/
+
+
+/** Large Screen Navigation **/
+
+@media only screen and (min-width: 601px) {
+    nav {
+        background-color: #606060;
+        padding: 10px;
+        text-align: center;
+    }
+
+    nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        text-align: center;
+    }
+
+    nav ul li {
+        display: inline-block;
+        margin: 0 10px;
+        text-align: center;
+
+    }
+
+    nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        text-align: center;
+        display: block;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li.active a {
+        background-color: #da9a19;
+        text-align: center;
+    }
+
+    nav a:hover {
+        background-color: #da9a19;
+        text-align: center;
+    }
+}
+
+
+/** end large screen navigation **/
+
+
+
+
+
+
+
+
 
 /*Main content stuff here*/
 main {
     padding: 20px;
     text-align: center;
-    width: 80%;
-    margin: 0 auto;
 
 
 }
@@ -91,8 +219,13 @@ p {
 
 
 
-img:hover {
+div.posters img:hover {
     box-shadow: 0 0 10px #da9a19;
+}
+
+div.shopall img:hover {
+    box-shadow: 0 0 10px #da9a19;
+   
 }
 
 div.shopall {
@@ -105,12 +238,10 @@ div.posters {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-  
+
 }
 
-div.posters figure {
-    margin: 3px;
-}
+
 
 
 
@@ -210,13 +341,9 @@ main address {
 main a {
     color: rgb(26, 34, 255);
     text-decoration: none;
-    
+
 }
 
-main a:hover {
-    color: rgb(218, 154, 25);
-    text-decoration: none;
-}
 
 main a:hover {
     text-decoration: underline;
@@ -226,3 +353,9 @@ footer p {
     width: 100%;
     text-align: center;
 }
+
+div.words {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
